@@ -10,6 +10,8 @@ Para este sprint se desarrollaran las tareas correspondientes a la Historia de U
 
 # Encargados
 * Tomás Donoso
+* Sebastián Poppen
+* Diego Villegas
 
 # Avances
 En el siguiente link se podrán revisar las descripciones y los avances de las tareas correspondientes a este Sprint
