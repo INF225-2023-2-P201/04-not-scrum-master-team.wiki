@@ -9,7 +9,7 @@ Para este sprint se desarrollaran las tareas correspondientes a la Historia de U
 > Se genera la intención del mensaje en código cisco.
 
 # Encargados
-Tomás Donoso
+* Tomás Donoso
 
 # Avances
 En el siguiente link se podrán revisar las descripciones y los avances de las tareas correspondientes a este Sprint
