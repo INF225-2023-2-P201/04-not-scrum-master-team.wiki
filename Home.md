@@ -24,5 +24,5 @@ Welcome to the 04-not-scrum-master-team wiki!
 * [Sprint Backlog 1](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/wiki/Sprint-Backlog-1)
 * [Sprint Backlog 2](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/wiki/Sprint-Backlog-2)
 
-# Resultados sprint
+
 
