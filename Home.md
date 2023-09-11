@@ -10,9 +10,8 @@ Welcome to the 04-not-scrum-master-team wiki!
 # Wikis
 
 * [Objetivos](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/wiki/Objetivos)
-* []()
-* []()
-* []()
-* []()
-* []()
-* Cuando yo la vi, dije si esa mujer fuera para mí, te lo tenía que decir, estas dura, dura, dura, dura
+* [Actores relevantes](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/wiki/Actores-relevantes)
+* [Diagrama de contexto](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/wiki/Diagrama-de-contexto)
+* [Modelo de dominio](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/wiki/Modelo-de-dominio)
+* [Requisitos funcionales](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/wiki/Requisitos-funcionales)
+* [Requisitos extrafuncionales](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/wiki/Requisitos-extrafuncionales)
