@@ -1,1 +1,1 @@
-[Hito 1.xlsx](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/files/12570594/Hito.1.xlsx)
+[Hito 1.xlsx](https://usmcl-my.sharepoint.com/:x:/g/personal/rodrigo_verav_usm_cl/EQsHobHXpTRGk_XDHCOwJVMBK5WEaywNhuPJ9XBbKcr0Ng?e=qYDwV0)
