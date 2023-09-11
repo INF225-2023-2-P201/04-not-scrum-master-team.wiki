@@ -5,3 +5,7 @@ Definir una base de datos de dispositivos con los atributos que estos vayan a te
 
 
 * Red
+
+Búsqueda de los dispositivos pertenecientes a la red.​
+
+Inserción de los dispositivos encontrados a la base de datos de dispositivos.
