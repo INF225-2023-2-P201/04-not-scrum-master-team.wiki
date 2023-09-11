@@ -19,7 +19,7 @@ Welcome to the 04-not-scrum-master-team wiki!
 * [Requisitos extrafuncionales](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/wiki/Requisitos-extrafuncionales)
 
 # Sprint backlog
-* [#1] (https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/wiki/Sprint-Backlog-1)
+* [#1](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/wiki/Sprint-Backlog-1)
 
 # Resultados sprint
 
