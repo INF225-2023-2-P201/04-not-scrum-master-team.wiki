@@ -15,3 +15,4 @@ Welcome to the 04-not-scrum-master-team wiki!
 * []()
 * []()
 * []()
+* Cuando yo la vi, dije si esa mujer fuera para mí, te lo tenía que decir, estas dura, dura, dura, dura
