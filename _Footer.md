@@ -1,4 +1,4 @@
-## Resultados Sprint Backlog 1
+## Resultados Sprint Backlog 2
 
 * Simulación de red:
 Se crea la red a través del simulador Cisco Packet Tracer:
