@@ -1,5 +1,7 @@
 Welcome to the 04-not-scrum-master-team wiki!
 
+#Integrantes
+
 * Rodrigo Lobos (Scrum master)
 * Ignacio Álvarez (Product owner)
 * Diego Villegas
@@ -15,3 +17,6 @@ Welcome to the 04-not-scrum-master-team wiki!
 * [Modelo de dominio](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/wiki/Modelo-de-dominio)
 * [Requisitos funcionales](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/wiki/Requisitos-funcionales)
 * [Requisitos extrafuncionales](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/wiki/Requisitos-extrafuncionales)
+
+#Sprint backlog
+
