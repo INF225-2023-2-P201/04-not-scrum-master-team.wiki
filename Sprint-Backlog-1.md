@@ -18,3 +18,7 @@ Para este sprint se desarrollaran las tareas correspondientes a la Historia de U
 
 (Inserte encargados)
 
+# Avances
+En el siguiente link se podrán revisar las descripciones y los avances de las tareas correspondientes a este Sprint
+[Trello](https://trello.com/b/W1J4B42b/h3-busqueda-de-dispositivos)
+
