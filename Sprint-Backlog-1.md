@@ -4,15 +4,15 @@ Para este sprint se desarrollaran las tareas correspondientes a la Historia de U
 
 * Base de Datos:
 
-> Definir una base de datos de dispositivos con los atributos que estos vayan a tener. ​
+> Definir una base de datos de dispositivos con los atributos que estos vayan a tener. ​Peso: 5
 
 * Red:
 
-> Búsqueda de los dispositivos pertenecientes a la red.​
+> Búsqueda de los dispositivos pertenecientes a la red.​ Peso: 5
 
-> Inserción de los dispositivos encontrados a la base de datos de dispositivos.
+> Inserción de los dispositivos encontrados a la base de datos de dispositivos. Peso: 5
 
-> Simulacion de red
+> Simulacion de red Peso: 7
 
 # Encargados
 
