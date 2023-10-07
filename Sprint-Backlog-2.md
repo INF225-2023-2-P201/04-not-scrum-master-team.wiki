@@ -1,5 +1,6 @@
 # Historia
-aaa
+[H4] https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/issues/4
+
 # Tareas
 Para este sprint se desarrollaran las tareas correspondientes a la Historia de Usuario "Traducción Automática" de nuestro proyecto. Las tareas asignadas para esta HU son:
 
