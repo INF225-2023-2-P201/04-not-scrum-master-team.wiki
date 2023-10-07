@@ -1,4 +1,4 @@
-#Historia
+# Historia
 [H4](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/issues/4)
 
 # Tareas
