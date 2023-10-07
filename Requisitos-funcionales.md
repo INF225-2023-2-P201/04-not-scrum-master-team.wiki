@@ -1,7 +1,6 @@
 # REQUISITOS FUNCIONALES​
 
 
-***
 
 
 * ### Denegación de servicios: denegar servicios a internet, a comunicación dispositivos, o disponibilidad a otras terminales​
