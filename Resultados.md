@@ -72,5 +72,5 @@ Sigue estos pasos para instalar spaCy en tu entorno de desarrollo:
 
 ## Verificación de la instalación
 
-Para verificar que spaCy se ha instalado correctamente, puedes crear un script Python y ejecutar el código fuente.
+Para verificar que spaCy se ha instalado correctamente, puedes ejecutar el código fuente.
 
