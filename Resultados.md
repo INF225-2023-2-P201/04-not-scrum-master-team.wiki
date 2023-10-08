@@ -9,7 +9,6 @@ Se crea la red a través del simulador Cisco Packet Tracer:
 Se crea la base de datos usando phpMyAmdin y MySQL, definiendo los dispositivos que participaran en la red
 ![imagen](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/assets/74474110/c9f32da7-a9f9-470b-a11b-f54599b63959)
 ![imagen](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/assets/74474110/38a796ef-b8a3-4358-b3ee-2783de17b923)
-![imagen]
 ![WhatsApp_Image_2023-10-08_at_4 30 44_PM](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/assets/135288936/dc7d39da-6a2e-49a6-8cc4-7cc473dcf380)
 ![WhatsApp_Image_2023-10-08_at_4 30 24_PM](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/assets/135288936/03f86361-3778-4a72-81c5-4754dd5c2db6)
 ![image](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/assets/135288936/78ccfdcd-3803-4470-8d61-79e58712d797)
