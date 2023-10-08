@@ -75,5 +75,12 @@ Sigue estos pasos para instalar spaCy en tu entorno de desarrollo:
 Para verificar que spaCy se ha instalado correctamente, puedes ejecutar el código fuente.
 
 ## Versión 1 del código
-El código correspondiente a esta entrega puede ser visto a través de este [link](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/blob/main/LengNaturalEspV1.py) 
+Para esta versión de nuestro código se definieron las instrucciones para permitir o denegar el paso de información de un nodo a otro. El código correspondiente a esta entrega puede ser visto a través de este [link](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/blob/main/LengNaturalEspV1.py)
+
+## Sintaxis del código
+Para el correcto funcionamiento del código se necesita seguir una sintaxis al realizar la petición de lenguaje natural la cual es la siguiente.
+* Se necesita que el mensaje contenga como verbo principal permitir/acceder para permitir el paso de información o denegar/bloquear para denegar el paso información.
+* Se necesita un adjetivo el cual puede ser "saliente" o "entrante", esto para señalar si se bloquea o permite la informacion saliente o entrante de los nodos.
+* Se necesitan señalar los 2 nodos que van a ser afectados por la instrucción, la forma de señalarlos puede ser a través de la ip correspondiente a los nodos o a través del nombre de este nodos, también puede ser una combinación de estos 2(señalando primero la ip de un nodo y después el nombre del otro nodo) 
+Un ejemplo de instrucción puede ser el siguiente: denegar todo el tráfico entrante del nodo Usuario a google
 
