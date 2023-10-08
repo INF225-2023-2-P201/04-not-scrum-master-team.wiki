@@ -64,7 +64,7 @@ Sigue estos pasos para instalar spaCy en tu entorno de desarrollo:
    python -m spacy download idioma
    ```
 
-   Por ejemplo, para descargar el modelo de idioma español, ejecuta:
+   Por ejemplo, para descargar el modelo de idioma español (que es el necesario para el buen uso del software), ejecuta:
 
    ```bash
    python -m spacy download es
