@@ -6,4 +6,4 @@
 
 * Riesgos de comprensión de intenciones:
 Dificultades en la interpretación precisa de las intenciones de los usuarios, lo que podría llevar a configuraciones erróneas de la red.
-* Problemas de Escalabilidad: A medida que la red crece y se vuelve más compleja, la capacidad de la IBN para gestionarla podría verse desafiada. Los problemas de escalabilidad podrían hacer que la red sea difícil de mantener y controlar.
+* Problema de Escalabilidad: Cuando la red se vuelve más grande y complicada, la IBN podría tener dificultades para manejarla. Esto podría hacer que sea complicado mantener y controlar la red.
