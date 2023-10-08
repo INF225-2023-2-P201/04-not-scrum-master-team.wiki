@@ -17,3 +17,21 @@ Se crea la base de datos usando phpMyAmdin y MySQL, definiendo los dispositivos 
 
 
 ## Resultados Sprint Backlog 2
+
+# Instalación de spaCy
+
+Este tutorial te guiará a través del proceso de instalación de la librería spaCy en tu sistema. spaCy es una poderosa librería de procesamiento de lenguaje natural (NLP) que te permitirá realizar tareas de procesamiento de texto de manera eficiente.
+
+## Prerrequisitos
+
+Antes de comenzar con la instalación de spaCy, asegúrate de tener instalado Python en tu sistema. Puedes descargar Python desde [python.org](https://www.python.org/downloads/) e instalarlo siguiendo las instrucciones adecuadas para tu sistema operativo.
+
+## Pasos para la instalación
+
+Sigue estos pasos para instalar spaCy en tu entorno de desarrollo:
+
+1. **Creación de un entorno virtual (opcional pero recomendado):** Se recomienda crear un entorno virtual para mantener las dependencias del proyecto aisladas de otras instalaciones de Python. Utiliza el siguiente comando para crear un entorno virtual:
+
+   ```bash
+   python -m venv myenv
+
