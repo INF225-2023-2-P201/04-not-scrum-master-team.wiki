@@ -18,8 +18,6 @@ Se crea la base de datos usando phpMyAmdin y MySQL, definiendo los dispositivos 
 
 ## Resultados Sprint Backlog 2
 
-
-```markdown
 # Instalación de spaCy
 
 Este tutorial te guiará a través del proceso de instalación de la librería spaCy en tu sistema. spaCy es una poderosa librería de procesamiento de lenguaje natural (NLP) que te permitirá realizar tareas de procesamiento de texto de manera eficiente.
