@@ -75,5 +75,5 @@ Sigue estos pasos para instalar spaCy en tu entorno de desarrollo:
 Para verificar que spaCy se ha instalado correctamente, puedes ejecutar el código fuente.
 
 ## Versión 1 del código
-El código correspondiente a esta entrega puede ser visto a través de este [link](LengNaturalEspV1.py) 
+El código correspondiente a esta entrega puede ser visto a través de este [link](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/blob/main/LengNaturalEspV1.py) 
 
