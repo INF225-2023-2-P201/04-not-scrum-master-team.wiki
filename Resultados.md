@@ -11,4 +11,4 @@ Se crea la base de datos usando phpMyAmdin y MySQL, definiendo los dispositivos 
 ![imagen](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/assets/74474110/38a796ef-b8a3-4358-b3ee-2783de17b923)
 ![imagen]
 
-## Resultados Sprint Backlog 1
+## Resultados Sprint Backlog 2
