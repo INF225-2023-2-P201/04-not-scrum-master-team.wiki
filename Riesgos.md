@@ -7,3 +7,8 @@
 * Riesgos de comprensión de intenciones:
 Dificultades en la interpretación precisa de las intenciones de los usuarios, lo que podría llevar a configuraciones erróneas de la red.
 * Problema de Escalabilidad: Cuando la red se vuelve más grande y complicada, la IBN podría tener dificultades para manejarla. Esto podría hacer que sea complicado mantener y controlar la red.
+* Error en BD: Al utilizar una base de datos local, si los detalles para conectarse a una base de datos local, como la dirección, el usuario, la contraseña o el número de puerto, no se ingresan correctamente en el programa que intenta acceder a la base de datos, entonces la conexión no funcionará y se podrá acceder a los datos.
+
+
+
+
