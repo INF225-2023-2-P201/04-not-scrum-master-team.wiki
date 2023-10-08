@@ -18,4 +18,4 @@ Para este sprint se desarrollaran las tareas correspondientes a la Historia de U
 
 # Avances
 En el siguiente link se podrán revisar las descripciones y los avances de las tareas correspondientes a este Sprint
-[Trello.(https://trello.com/b/IU4V6uSA/h4-traducci%C3%B3n-automatica)
+[Trello](https://trello.com/b/IU4V6uSA/h4-traducci%C3%B3n-automatica)
