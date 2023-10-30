@@ -85,3 +85,5 @@ Para el correcto funcionamiento del código se necesita seguir una sintaxis al r
 
 Un ejemplo de instrucción puede ser el siguiente: denegar todo el tráfico entrante del nodo Usuario a google
 
+
+## Resultados Sprint Backlog 3
