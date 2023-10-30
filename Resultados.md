@@ -104,6 +104,10 @@ https://youtu.be/oC7CeJSXW9Y
 https://github.com/paein27/ProyectoIngesoft
 
 ## Sintaxis del código 
-* Edición de vlan: Para esta parte, se debe ingresar la intención de la siguiente manera:
-crear una VLAN llamada VLAN1 y agregarla a las interfaces FastEthernet0/1 y FastEthernet0/2. Recordar que al ingresar el nombre de vlan, debe ser tal que "VLAN<nro de vlan>" y las interfaces deben ser las asociadas a la red que se mostró en el hito 1.
-* cambio de ip: se debe ingresar de la siguiente manera:
+* Para la edición de vlan, se debe ingresar la intención de la siguiente manera
+"crear una VLAN llamada VLAN1 y agregarla a las interfaces FastEthernet0/1 y FastEthernet0/2"
+
+Recordar que al ingresar el nombre de vlan, debe ser tal que "VLAN<nro de vlan>" y las interfaces deben ser las asociadas a la red que se mostró en el hito 1.
+
+* Para el cambio de ip, se debe ingresar la inteción de la siguiente manera
+
