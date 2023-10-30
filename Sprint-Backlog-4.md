@@ -3,16 +3,15 @@
 
 [H1] https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/issues/1
 # Tareas
-Para este sprint se completará el desarrollo de los requisitos funcionales de la historia de usuario "Traducción Automática", los cuales quedaron a medias con el sprint anterior. Las tareas asignadas para esta HU son:
+Para este sprint se realizará el desarrollo de las historias de usuario 1 y 3 con las cuales se completa el desarrollo total del proyecto. Las tareas asignadas para estas HU son: 
 
 * Código:
-> El código traduce las intenciones para el segundo, tercer y cuarto requisito funcional. Peso: 10
-
-> Se genera la intención del mensaje en código cisco. Peso: 5
+> El código consulta base de datos para visualizar dispositivos de la red. Peso: 10
 
 # Encargados
+* Sebastián Poppen
+* Diego Villegas
+* Tomas Donoso
 * Rodrigo Vera
-* Rodrigo Lobos
-* Ignacio Álvarez
 
 # Avances
