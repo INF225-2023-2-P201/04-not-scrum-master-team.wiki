@@ -7,6 +7,7 @@ Para este sprint se realizará el desarrollo de las historias de usuario 1 y 3 c
 
 * Código:
 > El código consulta base de datos para visualizar dispositivos de la red. Peso: 10
+> Afinar detalles para entrega de proyecto. Peso: 5
 
 # Encargados
 * Sebastián Poppen
