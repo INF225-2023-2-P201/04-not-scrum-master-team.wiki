@@ -100,6 +100,9 @@ https://youtu.be/z0Wbh-7ArfM
 * Ejemplo del funcionamiento de la interfaz y el historial de peticiones
 https://youtu.be/oC7CeJSXW9Y
 
+* Repositorio del proyecto en django para la interfaz y base de datos
+https://github.com/paein27/ProyectoIngesoft
+
 ## Sintaxis del código 
 * Edición de vlan: Para esta parte, se debe ingresar la intención de la siguiente manera:
 crear una VLAN llamada VLAN1 y agregarla a las interfaces FastEthernet0/1 y FastEthernet0/2. Recordar que al ingresar el nombre de vlan, debe ser tal que "VLAN<nro de vlan>" y las interfaces deben ser las asociadas a la red que se mostró en el hito 1.
