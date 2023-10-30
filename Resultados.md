@@ -93,3 +93,10 @@ Un ejemplo de instrucción puede ser el siguiente: denegar todo el tráfico entr
 * Ejemplo del uso de diccionario.
 https://youtu.be/z0Wbh-7ArfM
 
+* Desarrollo de una interfaz que recibe peticiones y además da acceso a ellas para poder visualizarlas.
+![Captura de pantalla 2023-10-29 212518](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/assets/74377697/de6f987f-ae79-4416-9d11-c14bf1ea388e)
+
+* Ejemplo del funcionamiento de la interfaz y el historial de peticiones
+https://youtu.be/oC7CeJSXW9Y
+
+
