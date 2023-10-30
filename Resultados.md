@@ -87,3 +87,4 @@ Un ejemplo de instrucción puede ser el siguiente: denegar todo el tráfico entr
 
 
 ## Resultados Sprint Backlog 3
+* Desarrollo de diccionario que ayuda a traducir el lenguaje natural a lenguaje cisco de manera precisa.
