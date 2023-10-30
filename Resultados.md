@@ -104,7 +104,7 @@ https://youtu.be/oC7CeJSXW9Y
 https://github.com/paein27/ProyectoIngesoft
 
 ## Versión 2 del código
-Para esta versión de nuestro código se definieron las instrucciones de edición de vlan y cambio de ip de dispositivos. El código correspondiente a esta entrega puede ser visto a través de este [link](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/blob/main/LengNaturalEspV1_2.py)
+Para esta versión de nuestro código se definieron las instrucciones de edición de vlan y cambio de ip de dispositivos. El código correspondiente a esta entrega puede ser visto a través de este [link](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/blob/main/LengNaturalEspV2.py)
 
 ## Sintaxis del código 
 * Para la edición de vlan, se debe ingresar la intención de la siguiente manera
@@ -113,4 +113,7 @@ Para esta versión de nuestro código se definieron las instrucciones de edició
 Recordar que al ingresar el nombre de vlan, debe ser tal que "VLAN<nro de vlan>" y las interfaces deben ser las asociadas a la red que se mostró en el hito 1.
 
 * Para el cambio de ip, se debe ingresar la inteción de la siguiente manera
+"cambiar ip de <Numero IP/Nombre host> a <IP a designar>" 
+
+Se debe tener cuidado con el nombre del host, debe ser exacto al de la red.
 
