@@ -100,3 +100,4 @@ https://youtu.be/z0Wbh-7ArfM
 * Ejemplo del funcionamiento de la interfaz y el historial de peticiones
 https://youtu.be/oC7CeJSXW9Y
 
+## Sintáxis del código 
