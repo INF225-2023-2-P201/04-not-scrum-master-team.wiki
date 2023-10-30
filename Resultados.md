@@ -87,7 +87,7 @@ Un ejemplo de instrucción puede ser el siguiente: denegar todo el tráfico entr
 
 
 ## Resultados Sprint Backlog 3
-* Desarrollo de diccionario que ayuda a traducir el lenguaje natural a lenguaje cisco de manera precisa.
+* Desarrollo de diccionario que ayuda a traducir el lenguaje natural a lenguaje cisco de manera automática y precisa.
 ![Captura de pantalla 2023-10-29 212107](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/assets/74377697/a89a80f1-ec2f-4fc8-a2c8-4c9647581454)
 
 * Ejemplo del uso de diccionario.
