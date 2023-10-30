@@ -1,6 +1,6 @@
 # Historia
-[H4] https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/issues/4
-
+[H3] https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/issues/3
+[H1] https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/issues/1
 # Tareas
 Para este sprint se completará el desarrollo de los requisitos funcionales de la historia de usuario "Traducción Automática", los cuales quedaron a medias con el sprint anterior. Las tareas asignadas para esta HU son:
 
