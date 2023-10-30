@@ -19,7 +19,7 @@ Welcome to the 04-not-scrum-master-team wiki!
 * [Requisitos extrafuncionales](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/wiki/Requisitos-extrafuncionales)
 * [Riesgos](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/wiki/Riesgos)
 * [Task Board](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/wiki/Task-board)
-* [Respaldo Videos]
+* [Respaldo Videos] (https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/wiki/Respaldo-Videos)
 
 # Sprint backlog
 * [Sprint Backlog 1](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/wiki/Sprint-Backlog-1)
