@@ -103,6 +103,9 @@ https://youtu.be/oC7CeJSXW9Y
 * Repositorio del proyecto en django para la interfaz y base de datos
 https://github.com/paein27/ProyectoIngesoft
 
+## Versión 2 del código
+Para esta versión de nuestro código se definieron las instrucciones de edición de vlan y cambio de ip de dispositivos. El código correspondiente a esta entrega puede ser visto a través de este [link](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/blob/main/LengNaturalEspV1_2.py)
+
 ## Sintaxis del código 
 * Para la edición de vlan, se debe ingresar la intención de la siguiente manera
 "crear una VLAN llamada VLAN1 y agregarla a las interfaces FastEthernet0/1 y FastEthernet0/2"
