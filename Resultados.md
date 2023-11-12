@@ -93,16 +93,6 @@ Un ejemplo de instrucción puede ser el siguiente: denegar todo el tráfico entr
 * Ejemplo del uso de diccionario.
 https://youtu.be/z0Wbh-7ArfM
 
-* Desarrollo de una interfaz que recibe peticiones y además da acceso a ellas para poder visualizarlas.
-![Captura de pantalla 2023-10-29 212704](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/assets/74377697/62b23b6a-79e0-4f63-868f-97f95c35a365)
-![Captura de pantalla 2023-10-29 212518](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/assets/74377697/de6f987f-ae79-4416-9d11-c14bf1ea388e)
-
-* Ejemplo del funcionamiento de la interfaz y el historial de peticiones
-https://youtu.be/oC7CeJSXW9Y
-
-* Repositorio del proyecto en django para la interfaz y base de datos
-https://github.com/paein27/ProyectoIngesoft
-
 ## Versión 2 del código
 Para esta versión de nuestro código se definieron las instrucciones de edición de vlan y cambio de ip de dispositivos. El código correspondiente a esta entrega puede ser visto a través de este [link](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/blob/main/LengNaturalEspV2.py)
 
@@ -116,4 +106,16 @@ Recordar que al ingresar el nombre de vlan, debe ser tal que "VLAN<nro de vlan>"
 "cambiar ip de <Numero IP/Nombre host> a <IP a designar>" 
 
 Se debe tener cuidado con el nombre del host, debe ser exacto al de la red.
+
+## Resultados Sprint Backlog 4
+* Desarrollo de una interfaz que recibe peticiones y además da acceso a ellas para poder visualizarlas.
+![Captura de pantalla 2023-10-29 212704](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/assets/74377697/62b23b6a-79e0-4f63-868f-97f95c35a365)
+![Captura de pantalla 2023-10-29 212518](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/assets/74377697/de6f987f-ae79-4416-9d11-c14bf1ea388e)
+
+* Ejemplo del funcionamiento de la interfaz y el historial de peticiones
+https://youtu.be/oC7CeJSXW9Y
+
+* Repositorio del proyecto en django para la interfaz y base de datos
+https://github.com/paein27/ProyectoIngesoft
+
 
