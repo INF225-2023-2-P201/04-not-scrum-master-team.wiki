@@ -1,19 +1,14 @@
 # Historia
 [H3] https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/issues/3
-
-[H1] https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/issues/1
 # Tareas
-Para este sprint se realizará el desarrollo de las historias de usuario 1 y 3 con las cuales se completa el desarrollo total del proyecto. Las tareas asignadas para estas HU son: 
+Para este sprint se realizará el desarrollo de las historias de usuario 3 con la cual se desarrolla una interfaz capaz de registrar peticiones y mostrar el historial de estas. La tarea asignada para esta HU son: 
 
 * Código:
-> El código consulta base de datos para visualizar dispositivos de la red. Peso: 10
-
-> Afinar detalles para entrega de proyecto. Peso: 5
+> El código consulta base de datos para visualizar peticiones realizadas. Peso: 8
 
 # Encargados
-* Sebastián Poppen
 * Diego Villegas
 * Tomas Donoso
-* Rodrigo Vera
+* Ignacio Álvarez 
 
 # Avances
