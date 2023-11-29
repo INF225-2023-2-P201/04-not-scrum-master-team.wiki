@@ -118,4 +118,14 @@ https://youtu.be/oC7CeJSXW9Y
 * Repositorio del proyecto en django para la interfaz y base de datos
 https://github.com/paein27/ProyectoIngesoft
 
+## Resultados Sprint Backlog 5
+Se puedo completar las tareas impuestas en el sprint backlog, como resultado se pudo hacer la integración de todos los elementos a través de Django: interfaz; base de datos; SW de traducción. La página registra y almacena las peticiones en esta actualización, no las intenciones como se había hecho anteriormente, y se visualizan las configuraciones en la red:
+![image](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/assets/104530048/9c444fd4-ef19-4601-9e36-63c5c1ef5047)
+![image](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/assets/104530048/2dcc9315-9f78-44c1-8a37-cc30510d2939)
+![image](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/assets/104530048/94ab308f-fcd2-4586-b689-01cbaa833f4a)
+![image](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/assets/104530048/95a65977-e27c-4def-9a42-6d14dfe93725)
+![image](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/assets/104530048/fb033e17-e54a-4029-a65e-d9f9ad6ff612)
+![image](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/assets/104530048/7dfd9090-c279-43a1-a79d-7644086fad7d)
+
+
 
