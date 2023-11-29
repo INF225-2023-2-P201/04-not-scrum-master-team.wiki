@@ -1,4 +1,4 @@
-*Para todas las pruebas se utilizo la herramiento Postman para probar las interfaces con metodos get.
+* Para todas las pruebas se utilizo la herramiento Postman para probar las interfaces con metodos get.
 
 
 # Página principal
