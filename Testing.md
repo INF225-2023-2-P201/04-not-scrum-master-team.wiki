@@ -17,5 +17,8 @@ En la página del historial de peticiones se puede observar que respondía corre
 Obtención y visualización de valores de la tabla de los dispositivos de la red.
 ![image3](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/assets/74991489/95cb8353-d040-48de-a061-532a5865d7b5)
 
+En esta última página se puede observar que responde correctamente y contiene los elementos adecuados para su correcto funcionamiento.
+
 # General
 ![image4](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/assets/74991489/11ca1145-60f1-4815-869a-37bf8ab7e2ad)
+En esta imagen se puede observar como la pagina web efectivamente recibió las peticiones realizadas por los testing de Postman.
