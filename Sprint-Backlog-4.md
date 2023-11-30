@@ -12,3 +12,6 @@ Para este sprint se realizará el desarrollo de las historias de usuario 3 con l
 * Ignacio Álvarez 
 
 # Avances
+
+En el siguiente link se podrán revisar las descripciones y los avances de las tareas correspondientes a este Sprint
+[Trello](https://trello.com/b/Qq2eAfV7/proyecto-ingenieria-de-software)
