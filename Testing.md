@@ -11,7 +11,7 @@ Se puede observar que la solicitud se procesó de manera correcta, además de qu
 Obtención y visualización de valores de la tabla de peticiones.
 ![image2](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/assets/74991489/1db00a5a-52af-4aaf-9e38-5b9f9d19a10a)
 
-
+En la página del historial de peticiones se puede observar que respondía correctamente, además se pudo comprobar que le botón de GitHub redirige correctamente a la pagina y por ultimo los elementos que se encuentran en la pagina están correctos.
 
 # Página de dispositivos
 Obtención y visualización de valores de la tabla de los dispositivos de la red.
