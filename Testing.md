@@ -5,9 +5,13 @@
 Confirmación de la petición y que sea ingresada correctamente.
 ![image1](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/assets/74991489/542291cd-095a-4859-9ed1-2aa8136ab56c)
 
+Se puede observar que la solicitud se procesó de manera correcta, además de que la pagina contiene los elementos necesarios para el funcionamiento correcto de la web.
+
 # Página de historial de peticiones
 Obtención y visualización de valores de la tabla de peticiones.
 ![image2](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/assets/74991489/1db00a5a-52af-4aaf-9e38-5b9f9d19a10a)
+
+
 
 # Página de dispositivos
 Obtención y visualización de valores de la tabla de los dispositivos de la red.
