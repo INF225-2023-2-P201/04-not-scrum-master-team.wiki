@@ -21,4 +21,5 @@ En esta última página se puede observar que responde correctamente y contiene 
 
 # General
 ![image4](https://github.com/INF225-2023-2-P201/04-not-scrum-master-team/assets/74991489/11ca1145-60f1-4815-869a-37bf8ab7e2ad)
+
 En esta imagen se puede observar como la pagina web efectivamente recibió las peticiones realizadas por los testing de Postman.
